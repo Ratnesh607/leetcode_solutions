@@ -1796,10 +1796,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Ratnesh607/leetcode_solutions/tree/master/1201-ugly-number-iii) |
+| [3312-sorted-gcd-pair-queries](https://github.com/Ratnesh607/leetcode_solutions/tree/master/3312-sorted-gcd-pair-queries) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Ratnesh607/leetcode_solutions/tree/master/1201-ugly-number-iii) |
+| [3312-sorted-gcd-pair-queries](https://github.com/Ratnesh607/leetcode_solutions/tree/master/3312-sorted-gcd-pair-queries) |
 ## Inclusion-Exclusion Principle
 |  |
 | ------- |
