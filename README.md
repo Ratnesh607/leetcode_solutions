@@ -676,6 +676,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4049-count-values-with-equally-spaced-occurrences-ii](https://github.com/Ratnesh607/leetcode_solutions/tree/master/4049-count-values-with-equally-spaced-occurrences-ii) |
 | [4056-number-of-intersecting-interval-pairs-i](https://github.com/Ratnesh607/leetcode_solutions/tree/master/4056-number-of-intersecting-interval-pairs-i) |
 | [4057-number-of-intersecting-interval-pairs-ii](https://github.com/Ratnesh607/leetcode_solutions/tree/master/4057-number-of-intersecting-interval-pairs-ii) |
+| [4061-minimum-queen-moves-to-reach-target](https://github.com/Ratnesh607/leetcode_solutions/tree/master/4061-minimum-queen-moves-to-reach-target) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/Ratnesh607/leetcode_solutions/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Enumeration
 |  |
@@ -986,6 +987,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/Ratnesh607/leetcode_solutions/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/Ratnesh607/leetcode_solutions/tree/master/4000-largest-integer-with-given-digit-sum) |
 | [4039-sum-of-decoded-numbers](https://github.com/Ratnesh607/leetcode_solutions/tree/master/4039-sum-of-decoded-numbers) |
+| [4061-minimum-queen-moves-to-reach-target](https://github.com/Ratnesh607/leetcode_solutions/tree/master/4061-minimum-queen-moves-to-reach-target) |
 ## Number Theory
 |  |
 | ------- |
