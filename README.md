@@ -670,6 +670,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4015-weighted-sum-of-a-tree](https://github.com/Ratnesh607/leetcode_solutions/tree/master/4015-weighted-sum-of-a-tree) |
 | [4024-nearest-available-drone](https://github.com/Ratnesh607/leetcode_solutions/tree/master/4024-nearest-available-drone) |
 | [4031-find-all-numbers-disappeared-in-an-array-ii](https://github.com/Ratnesh607/leetcode_solutions/tree/master/4031-find-all-numbers-disappeared-in-an-array-ii) |
+| [4034-minimum-bishop-moves-to-reach-target](https://github.com/Ratnesh607/leetcode_solutions/tree/master/4034-minimum-bishop-moves-to-reach-target) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/Ratnesh607/leetcode_solutions/tree/master/4038-count-integers-appearing-in-a-single-block) |
 | [4039-sum-of-decoded-numbers](https://github.com/Ratnesh607/leetcode_solutions/tree/master/4039-sum-of-decoded-numbers) |
 | [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/Ratnesh607/leetcode_solutions/tree/master/4048-count-values-with-equally-spaced-occurrences-i) |
@@ -986,6 +987,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/Ratnesh607/leetcode_solutions/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/Ratnesh607/leetcode_solutions/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/Ratnesh607/leetcode_solutions/tree/master/4000-largest-integer-with-given-digit-sum) |
+| [4034-minimum-bishop-moves-to-reach-target](https://github.com/Ratnesh607/leetcode_solutions/tree/master/4034-minimum-bishop-moves-to-reach-target) |
 | [4039-sum-of-decoded-numbers](https://github.com/Ratnesh607/leetcode_solutions/tree/master/4039-sum-of-decoded-numbers) |
 | [4061-minimum-queen-moves-to-reach-target](https://github.com/Ratnesh607/leetcode_solutions/tree/master/4061-minimum-queen-moves-to-reach-target) |
 ## Number Theory
