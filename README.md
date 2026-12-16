@@ -666,6 +666,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Ratnesh607/leetcode_solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Ratnesh607/leetcode_solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/Ratnesh607/leetcode_solutions/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
+| [3996-even-number-of-knight-moves](https://github.com/Ratnesh607/leetcode_solutions/tree/master/3996-even-number-of-knight-moves) |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/Ratnesh607/leetcode_solutions/tree/master/4014-minimum-total-price-after-applying-discounts) |
 | [4015-weighted-sum-of-a-tree](https://github.com/Ratnesh607/leetcode_solutions/tree/master/4015-weighted-sum-of-a-tree) |
 | [4024-nearest-available-drone](https://github.com/Ratnesh607/leetcode_solutions/tree/master/4024-nearest-available-drone) |
@@ -986,6 +987,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3959-check-good-integer](https://github.com/Ratnesh607/leetcode_solutions/tree/master/3959-check-good-integer) |
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/Ratnesh607/leetcode_solutions/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/Ratnesh607/leetcode_solutions/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
+| [3996-even-number-of-knight-moves](https://github.com/Ratnesh607/leetcode_solutions/tree/master/3996-even-number-of-knight-moves) |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/Ratnesh607/leetcode_solutions/tree/master/4000-largest-integer-with-given-digit-sum) |
 | [4034-minimum-bishop-moves-to-reach-target](https://github.com/Ratnesh607/leetcode_solutions/tree/master/4034-minimum-bishop-moves-to-reach-target) |
 | [4039-sum-of-decoded-numbers](https://github.com/Ratnesh607/leetcode_solutions/tree/master/4039-sum-of-decoded-numbers) |
